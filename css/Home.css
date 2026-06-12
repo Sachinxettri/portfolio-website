@@ -1,0 +1,123 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    color: white;
+}
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+} */
+header{
+    background-image:url(../photos/OIP.webp);
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    height: 500px;
+    width: 1500px;
+    padding-left: 30px;
+
+}
+
+.Logo{
+    display:flex;
+}
+#Button{
+    margin-left: 1300px;
+    margin-top: 10px;
+    border: 2px solid red;
+    background-color: red;
+    padding: 0%;
+    border-radius: 4px;
+}
+h1{
+    color: red;
+    align-items: left;
+    
+}
+.paragraf{
+    text-align: center;
+    margin-top: 40px;
+    font-size:50px ;
+
+}
+ #p1{
+    font-size: 19px;
+    text-align: center;
+    margin-top: 17px;
+}
+#p2{
+    font-size: 19px;
+    text-align: center;
+    margin-top: 17px;
+}
+.select{
+    text-align: center;
+}
+.usmailer{
+    text-align: center;
+    margin-top: 20px;
+}
+.usmailer input{
+    width: 300px;
+    height: 42px;
+    border: 2px solid rgb(241, 240, 240);
+    color: white;
+    background: transparent;
+    text-align: left;
+}
+.usmailer button{
+    width: 85px;
+    height: 42px;
+    border: 2px solid red;
+    background-color: red;
+    border-radius: 2px;
+    text-align: center;
+    
+}
+.Movie-section{
+    background-image:url(../photos/OIP1.webp) ;
+    background-size: cover;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.box{
+    border: solid 2px black;
+    /* border: transparent; */
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.box-img{
+    height: 300px;
+    background-size: cover;
+    margin-top: 2px;
+}
+.box-content{
+    margin-left: 10px;
+    margin-right: 10px;
+    background-color: white;
+}
+.box-content h2{
+    color: black;
+    text-align: center;
+}
+.box-content p{
+    color: rgb(0, 0, 0);
+    margin-left: 3px;
+    margin-top: 4px;
+}
+
+
+.space{
+    height: 700px;
+    background-color: rgb(70, 106, 106);
+}
+footer{
+    height: 400px;
+    background-color: rgb(53, 53, 53);
+}
